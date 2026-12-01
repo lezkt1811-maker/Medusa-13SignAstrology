@@ -2,7 +2,7 @@
    site is installable and works offline for previously-visited pages. This
    file does not touch any of the site's existing JS/CSS/HTML logic. */
 
-const SC13_CACHE = "medusa-astrology-v1";
+const SC13_CACHE = "medusa-astrology-v2";
 const SC13_SHELL = [
   "./",
   "./index.html",
